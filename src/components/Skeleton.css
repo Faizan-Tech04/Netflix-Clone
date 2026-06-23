@@ -1,0 +1,32 @@
+.skeleton_container{
+  display:flex;
+  gap:10px;
+  padding:20px;
+  overflow:hidden;
+}
+
+.skeleton_card{
+  width:200px;
+  height:300px;
+  border-radius:10px;
+  background:linear-gradient(
+    90deg,
+    #222 25%,
+    #333 50%,
+    #222 75%
+  );
+
+  background-size:200% 100%;
+
+  animation:loading 1.5s infinite;
+}
+
+@keyframes loading{
+  0%{
+    background-position:200% 0;
+  }
+
+  100%{
+    background-position:-200% 0;
+  }
+}
